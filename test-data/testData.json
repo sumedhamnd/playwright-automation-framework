@@ -1,0 +1,23 @@
+{
+  "users": {
+    "valid": {
+      "email": "sumedhamnd@gmail.com",
+      "password": "Stan@1653"
+    },
+    "invalid": {
+      "email": "invalid@test.com",
+      "password": "wrongpassword123"
+    }
+  },
+  "products": {
+    "targetProduct": "ZARA COAT 3",
+    "country": "India",
+    "productId": "6960eae1c941646b7a8b3ed3"
+  },
+  "urls": {
+    "baseUrl": "https://rahulshettyacademy.com",
+    "loginUrl": "/client/#/auth/login",
+    "dashboardUrl": "/client/#/dashboard/dash",
+    "apiBase": "https://rahulshettyacademy.com/api/ecom"
+  }
+}
